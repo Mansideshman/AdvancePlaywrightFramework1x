@@ -364,6 +364,17 @@ For issues, feature requests, or questions:
 
 ## 🔄 Latest Updates
 
+**Version 1.1.0** - June 2, 2026
+- Added Page Object Models for SauceDemo application:
+  - `BasePage.ts` - Base page with common functionality
+  - `LoginPage.ts` - Login page object model
+  - `InventoryPage.ts` - Inventory/products listing page
+  - `ItemDetailsPage.ts` - Individual item details page
+  - `CartPage.ts` - Shopping cart page
+  - `CheckoutStepOnePage.ts` - Checkout step 1 (customer info)
+  - `CheckoutStepTwoPage.ts` - Checkout step 2 (shipping info)
+  - `CheckoutCompletePage.ts` - Order completion page
+
 **Version 1.0.0** - May 27, 2026
 - Initial framework setup
 - TypeScript configuration
